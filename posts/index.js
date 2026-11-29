@@ -1,6 +1,23 @@
 // 記事メタデータ（本文は posts/{lang}/{slug}.md に分離）
 const posts = [
   {
+    "title": "今日のAI最前線：業務向けAI機能の提供と、AIインフラを見据えた設備投資",
+    "summary": "業務記録や写真・ウィジェットに関するAI機能が登場する一方、京セラはAI需要を見込んだ設備投資を計画しています。",
+    "category": "AI NEWS",
+    "date": "2026.11.29",
+    "thumbnail": "",
+    "slug": "2026-11-29",
+    "generationId": "22079293-75f5-410d-9327-46c0d4d88b2b",
+    "title_ko": "오늘의 AI 최전선：업무용 AI 기능 출시와 AI 인프라를 겨냥한 설비 투자",
+    "summary_ko": "업무 기록과 사진·위젯 관련 AI 기능이 등장하는 한편, 교세라는 AI 수요를 예상한 설비 투자를 계획하고 있습니다.",
+    "title_zh-cn": "今日 AI 前沿：面向企业的AI功能上线，以及着眼于AI基础设施的设备投资",
+    "summary_zh-cn": "面向业务记录、照片和小组件的AI功能相继出现；与此同时，京瓷计划进行设备投资，以满足对AI需求的预期。",
+    "title_en": "AI Frontier Today：Business AI Features and Investment in AI Infrastructure",
+    "summary_en": "AI features for business records, photos, and widgets are emerging, while Kyocera plans capital investment in anticipation of AI-driven demand.",
+    "title_zh-tw": "今日 AI 前沿：面向業務的 AI 功能推出，以及著眼 AI 基礎設施的設備投資",
+    "summary_zh-tw": "業務記錄、照片與小工具相關的 AI 功能陸續登場，京瓷則計劃投資設備，以因應 AI 需求。"
+  },
+  {
     "title": "今日のAI最前線：AI機能の発表から企業投資・運用課題まで、広がる影響を追う",
     "summary": "AIでカスタムウィジェットを作る機能の発表や、AI需要を見込む設備投資、OSS保守と個人情報保護をめぐる課題を紹介します。",
     "category": "AI NEWS",

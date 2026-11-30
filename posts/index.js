@@ -1,6 +1,23 @@
 // 記事メタデータ（本文は posts/{lang}/{slug}.md に分離）
 const posts = [
   {
+    "title": "今日のAI最前線：暗号への懸念から工場・写真編集まで、AI活用の動き",
+    "summary": "暗号技術への懸念が広がる一方、製造現場では作業案内や技術支援にAIを使う事例が報告されています。",
+    "category": "AI NEWS",
+    "date": "2026.11.30",
+    "thumbnail": "",
+    "slug": "2026-11-30",
+    "generationId": "71a42a91-0714-474c-ab63-6c375e3ab2c9",
+    "title_zh-cn": "今日 AI 前沿：从对加密技术的担忧到工厂应用与照片编辑，AI应用动态",
+    "summary_zh-cn": "对加密技术的担忧日益扩大；与此同时，有报道称，制造现场已出现使用AI提供作业指引和技术支持的案例。",
+    "title_en": "AI Frontier Today：From concerns about encryption to factories and photo editing: AI in action",
+    "summary_en": "As concerns grow about the impact of AI on cryptography, reports describe its use in manufacturing to guide work and provide technical support.",
+    "title_ko": "오늘의 AI 최전선：암호화 우려부터 공장·사진 편집까지, AI 활용 동향",
+    "summary_ko": "암호 기술에 대한 우려가 커지는 한편, 제조 현장에서는 작업 안내와 기술 지원에 AI를 활용하는 사례가 보고되고 있습니다.",
+    "title_zh-tw": "今日 AI 前沿：從加密疑慮到工廠與照片編輯，AI應用動向",
+    "summary_zh-tw": "加密技術的疑慮持續升高之際，也有報導指出，製造現場正運用AI提供作業指引與技術支援。"
+  },
+  {
     "title": "今日のAI最前線：業務向けAI機能の提供と、AIインフラを見据えた設備投資",
     "summary": "業務記録や写真・ウィジェットに関するAI機能が登場する一方、京セラはAI需要を見込んだ設備投資を計画しています。",
     "category": "AI NEWS",

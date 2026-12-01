@@ -1,6 +1,23 @@
 // 記事メタデータ（本文は posts/{lang}/{slug}.md に分離）
 const posts = [
   {
+    "title": "今日のAI最前線：AIの暗号研究から、企業ネットワークやサービスへの影響まで",
+    "summary": "AIが暗号研究やゲーム審査、ネットワーク需要、開発・住まいのサービスに及ぼす動きが伝えられました。",
+    "category": "AI NEWS",
+    "date": "2026.12.01",
+    "thumbnail": "",
+    "slug": "2026-12-01",
+    "generationId": "879fa0b4-3e9e-4a8c-b62b-ab4c00da803c",
+    "title_en": "AI Frontier Today：From AI Cryptography Research to Its Impact on Corporate Networks and Services",
+    "summary_en": "Developments were reported on AI’s impact on cryptography research, game reviews, network demand, development tools, and home-related services.",
+    "title_zh-cn": "今日 AI 前沿：从 AI 密码学研究到对企业网络和服务的影响",
+    "summary_zh-cn": "报道称，AI 正影响密码学研究、游戏审核、网络需求以及开发和住房服务。",
+    "title_ko": "오늘의 AI 최전선：AI 암호 연구부터 기업 네트워크와 서비스에 미치는 영향까지",
+    "summary_ko": "AI가 암호 연구와 게임 심사, 네트워크 수요, 개발 및 주거 서비스에 미치는 동향이 전해졌습니다.",
+    "title_zh-tw": "今日 AI 前沿：從 AI 密碼學研究到對企業網路與服務的影響",
+    "summary_zh-tw": "報導涵蓋 AI 在密碼學研究與遊戲審查方面的動向，以及網路需求、開發與居住服務所受的影響。"
+  },
+  {
     "title": "今日のAI最前線：暗号への懸念から工場・写真編集まで、AI活用の動き",
     "summary": "暗号技術への懸念が広がる一方、製造現場では作業案内や技術支援にAIを使う事例が報告されています。",
     "category": "AI NEWS",

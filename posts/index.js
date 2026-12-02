@@ -1,6 +1,23 @@
 // 記事メタデータ（本文は posts/{lang}/{slug}.md に分離）
 const posts = [
   {
+    "title": "今日のAI最前線：音声AIや個人向けアシスタントなど、AIサービスの展開が進む",
+    "summary": "Google、Meta、メルカリ、OpenAI、Sakana AIが、AI機能やサービスの提供・表示方針を発表しました。",
+    "category": "AI NEWS",
+    "date": "2026.12.03",
+    "thumbnail": "",
+    "slug": "2026-12-03",
+    "generationId": "6e1659c8-b95a-46b4-94f6-a324276fe0ce",
+    "title_en": "AI Frontier Today：AI services expand, including voice AI and personal assistants",
+    "summary_en": "Google, Meta, Mercari, OpenAI, and Sakana AI announced AI features and services, along with policies on how they will be offered and displayed.",
+    "title_ko": "오늘의 AI 최전선：음성 AI와 개인용 어시스턴트 등 AI 서비스 출시 확대",
+    "summary_ko": "Google, Meta, 메루카리, OpenAI, Sakana AI가 AI 기능 및 서비스 제공과 표시 방침을 발표했습니다.",
+    "title_zh-tw": "今日 AI 前沿：語音 AI、個人助理等 AI 服務持續拓展",
+    "summary_zh-tw": "Google、Meta、Mercari、OpenAI 和 Sakana AI 發表了 AI 功能、服務提供及內容標示方針。",
+    "title_zh-cn": "今日 AI 前沿：语音 AI、个人助理等 AI 服务持续推出",
+    "summary_zh-cn": "Google、Meta、Mercari、OpenAI 和 Sakana AI 发布了有关 AI 功能、服务推出及内容展示政策的消息。"
+  },
+  {
     "title": "今日のAI最前線：AIの暗号研究から、企業ネットワークやサービスへの影響まで",
     "summary": "AIが暗号研究やゲーム審査、ネットワーク需要、開発・住まいのサービスに及ぼす動きが伝えられました。",
     "category": "AI NEWS",

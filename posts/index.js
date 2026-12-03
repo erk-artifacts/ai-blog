@@ -1,6 +1,23 @@
 // 記事メタデータ（本文は posts/{lang}/{slug}.md に分離）
 const posts = [
   {
+    "title": "今日のAI最前線：AI玩具の審査から開発機能まで、安全性と活用の動き",
+    "summary": "子ども向けAI玩具の販売審査やAI攻撃への懸念が報じられる一方、ゲーム制作ツールや開発者向け機能も発表されました。",
+    "category": "AI NEWS",
+    "date": "2026.12.04",
+    "thumbnail": "",
+    "slug": "2026-12-04",
+    "generationId": "3c5b43ec-2ce5-490d-8b12-0c7ebd7e17cd",
+    "title_en": "AI Frontier Today：From AI Toy Reviews to Developer Features: Safety and New Applications",
+    "summary_en": "Reports raise concerns about sales reviews for children’s AI toys and AI-powered attacks, while new game-making tools and developer features have also been announced.",
+    "title_ko": "오늘의 AI 최전선：AI 장난감 심사부터 개발 기능까지, 안전성과 활용을 둘러싼 움직임",
+    "summary_ko": "어린이용 AI 장난감의 판매 심사와 AI 공격에 대한 우려가 보도되는 한편, 게임 제작 도구와 개발자용 기능도 발표됐습니다.",
+    "title_zh-tw": "今日 AI 前沿：從 AI 玩具審查到開發功能：安全與應用的新動向",
+    "summary_zh-tw": "據報導，兒童 AI 玩具面臨銷售審查，外界也對 AI 攻擊表達憂慮；另一方面，遊戲製作工具及面向開發者的功能也已發布。",
+    "title_zh-cn": "今日 AI 前沿：从AI玩具审查到开发功能：安全与应用动态",
+    "summary_zh-cn": "有关儿童AI玩具销售审查和AI攻击的担忧受到报道，游戏制作工具及面向开发者的功能也相继发布。"
+  },
+  {
     "title": "今日のAI最前線：音声AIや個人向けアシスタントなど、AIサービスの展開が進む",
     "summary": "Google、Meta、メルカリ、OpenAI、Sakana AIが、AI機能やサービスの提供・表示方針を発表しました。",
     "category": "AI NEWS",

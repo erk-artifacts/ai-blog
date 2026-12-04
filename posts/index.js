@@ -1,6 +1,23 @@
 // 記事メタデータ（本文は posts/{lang}/{slug}.md に分離）
 const posts = [
   {
+    "title": "今日のAI最前線：動画生成から業務利用、安全性まで広がるAIの動き",
+    "summary": "実写映像からの別アングル生成や業務向け機能の拡充が紹介される一方、AIの安全性や産業への影響も話題になっています。",
+    "category": "AI NEWS",
+    "date": "2026.12.04",
+    "thumbnail": "",
+    "slug": "2026-12-04-2",
+    "generationId": "627267ac-fb09-4395-9874-c630cedb8c9a",
+    "title_zh-tw": "今日 AI 前沿：從影片生成到商務應用與安全性，AI 動向持續擴展",
+    "summary_zh-tw": "報導介紹了從實拍影像生成其他角度畫面，以及擴充商務功能等進展；與此同時，AI 安全性和對產業的影響也成為話題。",
+    "title_ko": "오늘의 AI 최전선：동영상 생성부터 업무 활용, 안전성까지 확장되는 AI 동향",
+    "summary_ko": "실사 영상에서 다른 앵글을 생성하거나 업무용 기능을 확충하는 사례가 소개되는 한편, AI의 안전성과 산업에 미치는 영향도 화제가 되고 있습니다.",
+    "title_en": "AI Frontier Today：AI developments span video generation, workplace use, and safety",
+    "summary_en": "Reports highlight tools that generate new camera angles from live-action footage and expanded workplace features, while AI safety and industry impacts are also in the spotlight.",
+    "title_zh-cn": "今日 AI 前沿：从视频生成到业务应用与安全性，AI动态不断扩展",
+    "summary_zh-cn": "报道介绍了根据实拍视频生成未拍摄角度画面、扩展面向业务的功能等进展；与此同时，AI安全性及其对产业的影响也成为话题。"
+  },
+  {
     "title": "今日のAI最前線：AI玩具の審査から開発機能まで、安全性と活用の動き",
     "summary": "子ども向けAI玩具の販売審査やAI攻撃への懸念が報じられる一方、ゲーム制作ツールや開発者向け機能も発表されました。",
     "category": "AI NEWS",

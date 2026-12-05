@@ -1,6 +1,23 @@
 // 記事メタデータ（本文は posts/{lang}/{slug}.md に分離）
 const posts = [
   {
+    "title": "今日のAI最前線：AIの収益分配、行政向け提供、悪用や映像の真偽をめぐる動き",
+    "summary": "YouTubeの運用変更や自治体向けChatGPTの条件に加え、AIの悪用、映像の真偽、製薬業界への影響が報じられました。",
+    "category": "AI NEWS",
+    "date": "2026.12.05",
+    "thumbnail": "",
+    "slug": "2026-12-05",
+    "generationId": "0e4ca32e-8df3-4683-b361-bec7a6e53bbe",
+    "title_en": "AI Frontier Today：Developments in AI Revenue Sharing, Government Access, Misuse, and the Authenticity of Video",
+    "summary_en": "Reports covered YouTube’s policy changes and ChatGPT terms for local government, as well as AI misuse, the authenticity of video, and the pharmaceutical industry’s exposure to AI.",
+    "title_ko": "오늘의 AI 최전선：AI 수익 배분, 정부 기관 대상 제공, 악용과 영상의 진위 관련 동향",
+    "summary_ko": "YouTube 운영 변경과 지자체 대상 ChatGPT 이용 조건에 더해 AI 악용, 영상의 진위, 제약 업계에 미치는 영향이 보도됐습니다.",
+    "title_zh-cn": "今日 AI 前沿：AI收益分成、面向政府机构的服务、滥用及影像真伪相关动态",
+    "summary_zh-cn": "除YouTube运营调整和面向地方政府的ChatGPT使用条件外，还有报道称AI遭到滥用、影像真伪难辨，以及AI对制药行业的影响。",
+    "title_zh-tw": "今日 AI 前沿：AI收益分配、面向行政機關的服務，以及濫用與影像真偽相關動向",
+    "summary_zh-tw": "除了 YouTube 的營運變動及面向地方政府的 ChatGPT 條件外，報導也涉及 AI 濫用、影像真偽及對製藥業的影響。"
+  },
+  {
     "title": "今日のAI最前線：動画生成から業務利用、安全性まで広がるAIの動き",
     "summary": "実写映像からの別アングル生成や業務向け機能の拡充が紹介される一方、AIの安全性や産業への影響も話題になっています。",
     "category": "AI NEWS",
